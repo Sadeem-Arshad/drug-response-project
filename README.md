@@ -108,7 +108,6 @@ All commands run from this folder.
 
 ## Known gaps
 
-- `notebooks/earlier_phases/03_advanced_models.ipynb` (the notebook that built the Morgan fingerprints, Morgan Ridge and Morgan MLP) is not in this folder. Its outputs (fingerprints, saved models, predictions) are in `data/processed/` and `models/`. Add the notebook before submitting if the team has it.
 - The Morgan MLP source-validation RMSEs and the learned-embedding MLP details come from the Phase 4 notes and were not re-run here.
 - The Morgan MLP architecture is confirmed from the weight shapes (2049 -> 128 -> 64 -> 20, ReLU). The dropout placement shown in the report is the usual one and cannot be read from the weights.
 
